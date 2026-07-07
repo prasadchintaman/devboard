@@ -8,6 +8,7 @@ spec:
    app: devboard-frontend
  ports:
    - protocol: TCP
-     port: 30080 # Port exposed by the Service
+     port: 8080 # Port exposed by the Service
      targetPort: 4173 # Port on the Pod to route traffic to
+     nodePort: 30080
  type: NodePort # Default type, accessible only within the cluster
