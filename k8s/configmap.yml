@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: devboard-config
+  namespace: devboard
+
+data:
+  POSTGRES_USER: "devboard"
+
